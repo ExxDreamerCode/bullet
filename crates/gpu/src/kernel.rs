@@ -27,6 +27,11 @@ impl fmt::Debug for KernelSrc {
 }
 
 impl KernelSrc {
+    /// The raw GPU source code of this kernel.
+    pub fn source(&self) -> &str {
+        &self.source
+    }
+
     /// ### Safety
     ///
     /// I solemnly swear that as long as the passed input and output
