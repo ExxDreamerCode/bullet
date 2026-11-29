@@ -3,6 +3,7 @@ pub mod clip;
 pub mod decay;
 pub mod radam;
 pub mod ranger;
+pub mod rangerlite;
 pub mod utils;
 pub mod wrap;
 
